@@ -1,0 +1,18 @@
+{
+  "name": "clean-architecture-tools",
+  "owner": {
+    "name": "MSG",
+    "url": "https://github.com/msg-01"
+  },
+  "description": "A Clean Architecture advisor skill for Claude — planning and reviewing software structure using Robert C. Martin's principles.",
+  "plugins": [
+    {
+      "name": "clean-architecture",
+      "source": "./",
+      "description": "Applies Clean Architecture principles (SOLID, component cohesion/coupling, the Dependency Rule, Humble Object) when planning or reviewing software structure.",
+      "version": "1.0.0",
+      "category": "code-quality",
+      "keywords": ["clean-architecture", "software-design", "code-review", "solid", "architecture"]
+    }
+  ]
+}

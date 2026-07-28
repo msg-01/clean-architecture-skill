@@ -1,0 +1,13 @@
+{
+  "name": "clean-architecture",
+  "description": "Applies Robert C. Martin's Clean Architecture principles — SOLID at the module level, component cohesion/coupling, the Dependency Rule, and the Humble Object pattern — when planning new systems/features or reviewing existing code and design docs for structural health.",
+  "version": "1.0.0",
+  "author": {
+    "name": "MSG",
+    "url": "https://github.com/msg-01"
+  },
+  "homepage": "https://github.com/msg-01/clean-architecture-skill",
+  "repository": "https://github.com/msg-01/clean-architecture-skill",
+  "license": "MIT",
+  "keywords": ["clean-architecture", "software-design", "code-review", "solid", "architecture", "robert-martin"]
+}
