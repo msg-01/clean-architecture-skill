@@ -1,0 +1,11 @@
+SLICE: {id}
+TITLE: {title}
+DATE: {date}
+
+== WHAT WAS CHECKED ==
+1.
+
+== FINDINGS (most serious first; file:line, what, why it matters) ==
+(none)
+
+VERDICT: CLEAN or FIXES NEEDED

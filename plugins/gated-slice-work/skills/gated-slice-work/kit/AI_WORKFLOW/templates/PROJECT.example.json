@@ -1,0 +1,15 @@
+{
+  "name": "<<Project name>>",
+  "mode": "zip",
+  "source": "src",
+  "version": {"file": "src/<<file holding the version>>", "regex": "VERSION\\s*=\\s*[\"']([^\"']+)"},
+  "test": {"command": "<<test command, run from the work folder>>", "pass_regex": "(\\d+) of (\\d+) tests pass", "needs_new_test": true, "timeout": 600},
+  "setup_commands": ["<<for example: pip install -r src/requirements.txt>>"],
+  "max_files": 5,
+  "ignore_top": [],
+  "allow_binary": false,
+  "zip_prefix": "<<ProjectName-Work>>",
+  "protected": ["<<an area that always needs the owner's OK first>>"],
+  "audit": [{"name": "<<full test run>>", "command": "<<command>>", "expect": "<<what a good result looks like>>"}],
+  "code_map": {"include": ["src"]}
+}
