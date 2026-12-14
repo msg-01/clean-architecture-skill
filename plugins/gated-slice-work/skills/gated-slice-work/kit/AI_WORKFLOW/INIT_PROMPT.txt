@@ -1,0 +1,1 @@
+Set up this project for slice work. I attached my project and the starter kit. Read AI_WORKFLOW/INIT.md in the kit and follow it. Use the skill gated-slice-work if you have it. Ask me what you need in plain, short words, and do not do any slice work in this chat.

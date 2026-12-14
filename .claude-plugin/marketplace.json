@@ -13,6 +13,14 @@
       "version": "1.0.0",
       "category": "code-quality",
       "keywords": ["clean-architecture", "software-design", "code-review", "solid", "architecture"]
+    },
+    {
+      "name": "gated-slice-work",
+      "source": "./plugins/gated-slice-work",
+      "description": "Small, gated, logged work slices for any project (one slice per chat), plus a setup chat for new projects.",
+      "version": "1.0.0",
+      "category": "workflow",
+      "keywords": ["workflow", "slices", "gated", "logs", "project-setup"]
     }
   ]
 }

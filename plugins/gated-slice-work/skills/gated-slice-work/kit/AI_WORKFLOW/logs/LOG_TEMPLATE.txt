@@ -1,0 +1,36 @@
+SLICE: {id}
+TITLE: {title}
+SIZE: {size}
+DATE: {date}
+
+== PLAN (plain words, written before the first change) ==
+What will be added:
+The effect:
+How it works:
+
+== MOVES (one line each, in order) ==
+1.
+
+== RESULT ==
+Tests: (x of y pass; name of the new test; or "none, owner tests")
+Files changed: (list)
+Patch: (patches/..., chain proof PASS)
+Left over / not done:
+Untested slices before this one (OVERRIDE): (none)
+
+== NEW TEXT (user-facing text the owner should check) ==
+(key or place | text; write "none" if there is no new text)
+
+== DECISIONS ==
+(one line each starting with "- ": decisions the owner made or still has to make)
+
+== TEST FOR OWNER (3 to 6 steps, plain words) ==
+1.
+
+== OWNER RESULT ==
+OWNER RESULT: (not tested yet)
+OWNER NOTES:
+
+== NEXT ==
+Next entry: (id and title)
+Needs from the owner:

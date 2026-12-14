@@ -1,0 +1,32 @@
+HOW TO WORK WITH THIS KIT (for the owner)
+
+One slice = one new chat. Never continue a slice in an old chat.
+
+STARTING A CHAT
+1. Open a new chat.
+2. Attach the newest zip (the first time it is the _start zip, after that the zip the last chat gave you).
+3. If you tested the last slice, attach its TXT log too. If you changed the files yourself, attach them as well.
+4. Paste the text from START_PROMPT.txt and add one word: start (if you attached the log), OVERRIDE (to skip testing), or approved (if the chat showed you a plan and waited).
+
+WHAT THE CHAT DOES
+- It checks the gates, tells you what it will do in plain words, does the work, tests it, and gives you the files and a TXT log.
+- BIG slices stop after the plan and wait for you to write "approved". Small slices go on by themselves.
+- If a gate fails it stops and tells you why. That is on purpose.
+
+YOUR PART AFTER EACH SLICE
+1. Do the 3 to 6 steps under TEST FOR OWNER. If the project works by "blocks", first apply the Find/Replace blocks in your live system.
+2. Open the TXT and change the line "OWNER RESULT: (not tested yet)" to "OWNER RESULT: PASS" or "OWNER RESULT: FAIL - what went wrong". Add notes under OWNER NOTES (console output helps). If you forget, giving the file still counts as done.
+3. Next chat: attach the new zip and this TXT. Or write OVERRIDE (the slice is recorded as not tested).
+
+IF A CHAT HITS THE LIMIT
+Nothing half-done is kept. Open a new chat with the SAME files as before and start again.
+
+OTHER CHAT TYPES (the chat tells you which one it is)
+- Review: a second look at a risky slice. It changes nothing. Give its report to the next chat with the slice log.
+- Audit: at the end of a group. Runs the big checks, then raises the version. Report only.
+- Decisions you make are written into the log under DECISIONS and carried to every later chat.
+
+YOU CAN SAY AT ANY TIME
+- "status" - the chat prints the list and where each slice stands.
+- "split it" - the chat proposes smaller pieces.
+- "OVERRIDE" - skip only the "last slice was tested" check. Every other gate stays.

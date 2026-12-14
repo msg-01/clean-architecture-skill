@@ -1,0 +1,15 @@
+{
+  "name": "<<Project name>>",
+  "mode": "blocks",
+  "source": "live",
+  "version": null,
+  "test": null,
+  "setup_commands": [],
+  "max_files": 3,
+  "allow_binary": false,
+  "zip_prefix": "<<ProjectName-Work>>",
+  "protected": ["<<an area that always needs the owner's OK first>>"],
+  "audit": [],
+  "syntax_check": true,
+  "code_map": {"include": ["live"]}
+}
