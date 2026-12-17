@@ -11,19 +11,4 @@
   "license": "MIT",
   "keywords": ["clean-architecture", "software-design", "code-review", "solid", "architecture", "robert-martin"]
 }
-{
-  "name": "gated-slice-work",
-  "version": "1.0.0",
-  "description": "Small, gated, logged work slices for any project, one per chat, plus a one-time setup chat for new projects. Works for code the chat can test, code applied by hand, and documents.",
-  "author": {
-    "name": "MSG",
-    "url": "https://github.com/msg-01"
-  },
-  "keywords": [
-    "workflow",
-    "slices",
-    "gated",
-    "logs",
-    "project-setup"
-  ]
-}
+
