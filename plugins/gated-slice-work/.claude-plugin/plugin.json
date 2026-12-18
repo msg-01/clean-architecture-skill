@@ -1,6 +1,6 @@
 {
   "name": "gated-slice-work",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "Small, gated, logged work slices for any project, one per chat, plus a one-time setup chat for new projects. Works for code the chat can test, code applied by hand, and documents.",
   "author": {
     "name": "MSG",

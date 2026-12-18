@@ -29,17 +29,21 @@ Findings are written up the way a careful technical reviewer would: verdict firs
 
 ```
 .claude-plugin/
-  plugin.json        # plugin manifest
   marketplace.json    # marketplace catalog (this repo is its own marketplace)
-skills/
+plugins/
   clean-architecture/
-    SKILL.md
-    references/
-      solid-principles.md
-      component-cohesion-coupling.md
-      dependency-rule-and-layers.md
-      boundaries-and-humble-object.md
-      case-study-and-implementation.md
+    .claude-plugin/
+      plugin.json     # plugin manifest
+    skills/
+      clean-architecture/
+        SKILL.md
+        references/
+          solid-principles.md
+          component-cohesion-coupling.md
+          dependency-rule-and-layers.md
+          boundaries-and-humble-object.md
+          case-study-and-implementation.md
+  gated-slice-work/   # a second plugin, in its own folder
 ```
 
 `SKILL.md` is the cheat sheet and workflow; the `references/` files hold the full depth on each principle and are only pulled in when a specific topic needs it.
